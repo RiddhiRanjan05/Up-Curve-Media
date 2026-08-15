@@ -100,4 +100,4 @@ UpCurve-media/
 
 This project is proprietary software for **Regal Curve Media**.
 
-Developed by **Navin Tiwari**.
+Developed by **Riddhi Ranjan**.
